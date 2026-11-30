@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:26:45.570893+00:00",
+  "generatedAt": "2026-11-30T02:42:33.110154+00:00",
   "totalMatches": 104,
   "matches": [
     {
@@ -2899,34 +2899,7 @@
       "twBroadcast": [
         "愛爾達體育台（付費）"
       ],
-      "goals": [
-        {
-          "minute": "36'",
-          "side": "home",
-          "team": "43820",
-          "player": "Nizar Alrashdan",
-          "score": "1-0",
-          "type": "G",
-          "assist": "Mousa Altamari"
-        },
-        {
-          "minute": "69'",
-          "side": "away",
-          "team": "43843",
-          "player": "Nadhir Benbouali",
-          "score": "1-1",
-          "type": "G",
-          "assist": "Riyad Mahrez"
-        },
-        {
-          "minute": "82'",
-          "side": "away",
-          "team": "43843",
-          "player": "Amine Gouiri",
-          "score": "1-2",
-          "type": "G"
-        }
-      ]
+      "goals": []
     },
     {
       "id": "400021506",
@@ -3251,60 +3224,7 @@
       "twBroadcast": [
         "愛爾達體育台（付費）"
       ],
-      "goals": [
-        {
-          "minute": "10'",
-          "side": "away",
-          "team": "43872",
-          "player": "Yassine Bounou",
-          "score": "0-1",
-          "type": "OG"
-        },
-        {
-          "minute": "39'",
-          "side": "home",
-          "team": "43872",
-          "player": "Achraf Hakimi",
-          "score": "1-1",
-          "type": "G"
-        },
-        {
-          "minute": "43'",
-          "side": "away",
-          "team": "43908",
-          "player": "Wilson Isidor",
-          "score": "1-2",
-          "type": "G",
-          "assist": "Jean-Kevin Duverne"
-        },
-        {
-          "minute": "45'+1'",
-          "side": "home",
-          "team": "43872",
-          "player": "Ismael Saibari",
-          "score": "2-2",
-          "type": "G",
-          "assist": "Achraf Hakimi"
-        },
-        {
-          "minute": "78'",
-          "side": "home",
-          "team": "43872",
-          "player": "Soufiane Rahimi",
-          "score": "3-2",
-          "type": "G",
-          "assist": "Chadi Riad"
-        },
-        {
-          "minute": "89'",
-          "side": "home",
-          "team": "43872",
-          "player": "Gessime Yassine",
-          "score": "4-2",
-          "type": "G",
-          "assist": "Soufiane Rahimi"
-        }
-      ]
+      "goals": []
     },
     {
       "id": "400021451",
