@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:40:20.593487+00:00",
+  "generatedAt": "2026-12-27T07:07:23.616143+00:00",
   "totalMatches": 104,
   "matches": [
     {
@@ -2153,34 +2153,7 @@
       "twBroadcast": [
         "愛爾達體育台（付費）"
       ],
-      "goals": [
-        {
-          "minute": "30'",
-          "side": "away",
-          "team": "43854",
-          "player": "Franck Kessie",
-          "score": "0-1",
-          "type": "G"
-        },
-        {
-          "minute": "68'",
-          "side": "home",
-          "team": "43948",
-          "player": "Deniz Undav",
-          "score": "1-1",
-          "type": "G",
-          "assist": "Nadiem Amiri"
-        },
-        {
-          "minute": "90'+4'",
-          "side": "home",
-          "team": "43948",
-          "player": "Deniz Undav",
-          "score": "2-1",
-          "type": "G",
-          "assist": "Felix Nmecha"
-        }
-      ]
+      "goals": []
     },
     {
       "id": "400021465",
